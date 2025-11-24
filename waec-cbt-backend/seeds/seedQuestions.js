@@ -1,6 +1,6 @@
 // seedQuestions.js
 const mongoose = require('mongoose');
-const Question = require('./models/Question');
+const Question = require('../models/Question');
 require('dotenv').config();
 
 const sampleQuestions = [

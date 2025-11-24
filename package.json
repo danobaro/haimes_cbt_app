@@ -1,0 +1,8 @@
+{
+  "name": "haimes-cbt-app-root",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "cd waec-cbt-backend && npm install",
+    "start": "node waec-cbt-backend/server.js"
+  }
+}
