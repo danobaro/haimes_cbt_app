@@ -20,6 +20,7 @@ const examRoutes = require('./routes/examRoutes');
 const userRoutes = require('./routes/userRoutes');
 const chatRoutes = require('./routes/chatRoutes');
 const streakRoutes = require('./routes/streakRoutes');
+const aiRoutes = require('./routes/aiRoutes');
 
 const app = express();
 
@@ -41,7 +42,7 @@ app.use('/api/exams', examRoutes);
 app.use('/api/user', userRoutes);
 app.use('/api/chat', chatRoutes);
 app.use('/api/streak', streakRoutes);
-app.use('/api/ai', require('./routes/aiRoutes'));
+app.use('/api/ai', aiRoutes);
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 app.get('/', (req, res) => res.send('WAEC CBT Backend Running ✅'));
